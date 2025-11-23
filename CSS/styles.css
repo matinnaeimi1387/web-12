@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+/* direction هموم چپ به راست است */
+html {
+  direction: rtl;
+  scroll-behavior: smooth;
+}
+body {
+  font-family: Vazirmatn;
+  background: darkslateblue;
+}
+/* list-style-type نقته های کنار لیست مربوط میشود */
+ul {
+  list-style-type: none;
+  padding-right: 0;
+}
+/* text-decoration یعنی حذف کردن خط زیر اینک*/
+/* inherit یعنی رنگ متن بالایش رو  به خودش میگیرد */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+/* display: flex; یعنی متن رو از زیر به کنارش انتقال میده */
+/* align-items: center; یه استایلی است که که اگر یه المنتی دیس پلی فلکس داشته باشد محتواش رو وقتی روبرو هم میزاره این از لحاظ عمودی اونارو فاصله میدهدتدتنذ*/
+/* justify-content: محتوا را از لحاظ افقی فاصله میده */
+#header {
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 50px;
+  margin: 20px;
+  padding: 10px 20px;
+}
+
+/* logo */
+#header .logo-link {
+  line-height: 0;
+}
+#header .logo-link .logo-img {
+  width: 55px;
+}
+
+#header .navbar-list {
+  display: flex;
+  gap: 32px;
+}
+#header .header-contact-link {
+  background: darkslateblue;
+  color: white;
+  padding: 7px 15px;
+  border-radius: 10px;
+}
+#header .header-contact-link .contact-icon {
+  margin-right: 5px;
+}
+.bg-beauty {
+  background-color: rgba(116, 109, 164, 0.903);
+}
+.bg-beautyk {
+  background-color: rgba(116, 109, 164, 0.903);
+}
+html,
+body {
+  position: relative;
+  height: 100%;
+}
+
+body {
+  font-family: Helvetica Neue, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper a {
+  text-decoration: none;
+  /* text-decoration: underline; زیر خط دارد */
+  /* text-decoration: line-through; روی المان خط میکشد */
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  /* background: #444; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.menu-list {
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin: 80px 40px;
+}
+.menu-item {
+  background-color: #ffffff2c;
+  border-radius: 18px;
+  width: 30%;
+  color: white;
+  padding: 14px;
+}
+.menu-img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  margin: 0 auto;
+  display: block;
+}
+.menu-teitel {
+  border-top: 1px solid white;
+  padding-top: 15px;
+  margin-bottom: 10px;
+}
+.menu-info-box {
+  display: flex;
+  justify-content: space-between;
+}
+.order-link {
+  background-color: white;
+  color: #000;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+#footer {
+  background-color: white;
+  padding-top: 20px;
+  padding: 40px;
+}
+.footer-info-box {
+  display: flex;
+  gap: 80px;
+  align-items: center;
+}
+.footer-section {
+  width: 50%;
+}
+.footer-title {
+  margin-bottom: 10px;
+}
+.footer-text {
+  line-height: 35px;
+}
+.footer-link {
+  margin-bottom: 10px;
+}
+.copy {
+  text-align: center;
+  margin-top: 40px;
+}
+.go-to {
+  background-color: darkslateblue;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 10px;
+}
+.width {
+  width: 18rem;
+}
